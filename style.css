@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff8ed;
+  color: #303044;
+}
+
+header { background: #ffb84d; padding: 22px; text-align: center; }
+header h1 { margin: 0; color: #572c55; }
+header p { margin-bottom: 0; }
+nav { background: #7653a6; padding: 14px; text-align: center; }
+nav a { color: white; text-decoration: none; margin: 0 16px; font-weight: bold; }
+nav a:hover { color: #ffe780; }
+main { max-width: 800px; margin: 32px auto; padding: 0 18px; }
+.welcome { background: #ffd6c9; border-radius: 16px; padding: 38px; text-align: center; }
+h2 { color: #a34058; }
+.welcome h2 { font-size: 32px; margin-top: 0; }
+.welcome p { line-height: 1.7; }
+.button, button { display: inline-block; background: #39a88c; color: white; padding: 11px 17px; border: 0; border-radius: 8px; text-decoration: none; font-weight: bold; cursor: pointer; }
+.button:hover, button:hover { background: #27816d; }
+.highlights { display: flex; gap: 14px; margin-top: 22px; }
+.highlight { flex: 1; text-align: center; padding: 20px 8px; border-radius: 12px; font-weight: bold; }
+.green { background: #c7eddf; }
+.yellow { background: #ffe780; }
+.purple { background: #d9ccf2; }
+.page-title { text-align: center; }
+.menu-item { background: white; border-left: 7px solid #39a88c; border-radius: 10px; padding: 16px; margin: 14px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.menu-item p { margin: 5px 0 0; color: #666; }
+.price { color: #7653a6; font-weight: bold; }
+.order-box { background: #ffe780; border-radius: 12px; text-align: center; padding: 18px; margin-top: 25px; }
+.order-box h2 { margin-top: 0; }
+.order-box button, .contact-box button { background: #7653a6; }
+.order-box button:hover, .contact-box button:hover { background: #572c55; }
+.info-card, .contact-box { padding: 22px; border-radius: 14px; margin: 16px 0; }
+.purple-card { background: #d9ccf2; }
+.green-card { background: #c7eddf; }
+.contact-box { background: #ffd6c9; }
+.contact-box h2 { margin-top: 0; }
+form { display: flex; flex-direction: column; gap: 8px; }
+input, textarea { font: inherit; padding: 9px; border: 1px solid #c1b7ae; border-radius: 6px; }
+form button { align-self: flex-start; margin-top: 8px; }
+footer { text-align: center; padding: 20px; color: #7653a6; }
+
+@media (max-width: 520px) {
+  nav a { margin: 0 8px; }
+  .highlights { flex-direction: column; }
+  .welcome { padding: 26px 18px; }
+  .menu-item { align-items: flex-start; }
+}
