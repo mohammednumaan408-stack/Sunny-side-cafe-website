@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sunny Side Café | Menu</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #fff8ed; color: #303044; }
+    header { background: #ffb84d; padding: 22px; text-align: center; }
+    header h1 { margin: 0; color: #572c55; }
+    nav { background: #7653a6; padding: 14px; text-align: center; }
+    nav a { color: white; text-decoration: none; margin: 0 16px; font-weight: bold; }
+    nav a:hover { color: #ffe780; }
+    main { max-width: 750px; margin: 30px auto; padding: 0 18px; }
+    h2 { color: #a34058; text-align: center; }
+    .item { background: white; border-left: 7px solid #39a88c; border-radius: 10px; padding: 16px; margin: 14px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .item p { margin: 5px 0 0; color: #666; }
+    .price { color: #7653a6; font-weight: bold; }
+    button { background: #39a88c; color: white; border: 0; border-radius: 7px; padding: 10px 14px; cursor: pointer; }
+    button:hover { background: #27816d; }
+    #order { text-align: center; background: #ffe780; border-radius: 10px; padding: 15px; margin-top: 24px; }
+    #place-order { display: block; margin: 12px auto 0; background: #7653a6; }
+    footer { text-align: center; padding: 20px; color: #7653a6; }
+    @media (max-width: 520px) { nav a { margin: 0 8px; } .item { align-items: flex-start; } }
+  </style>
+</head>
+<body>
+  <header><h1>☀ Sunny Side Café</h1><p>Something tasty for everyone</p></header>
+  <nav><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="visit.html">Visit Us</a></nav>
+  <main>
+    <h2>Today's Menu</h2>
+    <div class="item"><div><strong>☕ Cappuccino</strong><p>Espresso with smooth steamed milk</p></div><span class="price">$4</span><button onclick="addItem('Cappuccino')">Add</button></div>
+    <div class="item"><div><strong>🍵 Green Tea</strong><p>A soothing cup, served hot</p></div><span class="price">$3</span><button onclick="addItem('Green Tea')">Add</button></div>
+    <div class="item"><div><strong>🥐 Butter Croissant</strong><p>Flaky, golden, and freshly baked</p></div><span class="price">$3</span><button onclick="addItem('Butter Croissant')">Add</button></div>
+    <div id="order">Your order is empty.</div>
+    <button id="place-order" onclick="placeOrder()">Place order</button>
+  </main>
+  <footer>Freshly made, just for you!</footer>
+  <script>
+    let items = 0;
+    function addItem(name) {
+      items = items + 1;
+      document.getElementById('order').textContent = name + ' added! Items in your order: ' + items;
+    }
+
+    function placeOrder() {
+      if (items === 0) {
+        document.getElementById('order').textContent = 'Add an item before placing your order.';
+      } else {
+        document.getElementById('order').textContent = 'Thanks! Your order for ' + items + ' item(s) has been placed.';
+        items = 0;
+      }
+    }
+  </script>
+</body>
+</html>
